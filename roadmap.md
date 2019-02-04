@@ -11,11 +11,11 @@
 * [x] Emotibot 会话机器人
 * [x] 配置化
 * [x] dingdang-robot 插件兼容
+* [ ] 语音缓存，TEMP 目录 LRU 自清理
 
 ## wukong-server
 
 * [ ] 登录页
-* [ ] 语音缓存，TEMP 目录 LRU 自清理
 * [ ] 首页：会话历史页面
 * [ ] 首页：麦克风/输入文字直接交互
 * [ ] 配置页
