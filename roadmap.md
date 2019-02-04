@@ -12,7 +12,6 @@
 * [x] 配置化
 * [x] dingdang-robot 插件兼容
 * [ ] 语音缓存，TEMP 目录 LRU 自清理
-* [ ] Demo 录制
 
 ## wukong-server
 
@@ -24,6 +23,8 @@
 
 ## 其他
 
+* [ ] demo, showcases
+* [ ] blog 介绍
 * [ ] 文档站点
 * [ ] 自动化测试
 * [ ] README sheilds
