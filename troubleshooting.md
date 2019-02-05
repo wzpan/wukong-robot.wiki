@@ -22,4 +22,4 @@ ImportError: No module named _snowboydetect
 答：你需要确保两个事情：
 
 1. 使用 Python 3 执行本程序；
-2. 确保用上了平台可用的 _snowboydetect.so 包。建议[自行编译](https://github.com/wzpan/wukong-robot/wiki/roadmap)一个。
+2. 确保用上了平台可用的 _snowboydetect.so 包。建议[自行编译](https://github.com/wzpan/wukong-robot/wiki/install#4-%E7%BC%96%E8%AF%91-_snowboydetectso)一个。
