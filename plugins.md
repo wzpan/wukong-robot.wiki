@@ -4,7 +4,6 @@
 
 * [Email](#email)
 * [Camera](#camera)
-* [SendQR](#sendqr)
 * [CleanCache](#cleancache)
 
 ## Email
