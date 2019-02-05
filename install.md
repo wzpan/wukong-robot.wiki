@@ -31,7 +31,7 @@ pip install -r requirements.txt
 
 ## 4. 编译 _snowboydetect.so
 
-[手动编译](https://github.com/wzpan/snowboy) ，得到 _snowboydetect.so ，以支持更多的平台。
+[手动编译 snowboy](https://github.com/wzpan/snowboy) ，得到 _snowboydetect.so ，以支持更多的平台。
 
 ``` bash
 git clone https://github.com/wzpan/snowboy.git  # 使用我fork出来的版本以确保接口兼容
