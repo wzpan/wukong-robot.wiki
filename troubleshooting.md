@@ -23,3 +23,19 @@ ImportError: No module named _snowboydetect
 
 1. 使用 Python 3 执行本程序；
 2. 确保用上了平台可用的 _snowboydetect.so 包。建议[自行编译](https://github.com/wzpan/wukong-robot/wiki/install#4-%E7%BC%96%E8%AF%91-_snowboydetectso)一个。
+
+```
+Exception in thread Thread-6:
+Traceback (most recent call last):
+File "/Library/Frameworks/Python.framework/Versions/3.5/lib/python3.5/threading.py", line 914, in _bootstrap_inner
+self.run()
+File "/Users/FanXingGuo/Downloads/wukong-robot-master/robot/Player.py", line 81, in run
+self.pipe = subprocess.Popen(cmd, stdout=f, stderr=f)
+File "/Library/Frameworks/Python.framework/Versions/3.5/lib/python3.5/subprocess.py", line 947, in **init**
+restore_signals, start_new_session)
+File "/Library/Frameworks/Python.framework/Versions/3.5/lib/python3.5/subprocess.py", line 1551, in _execute_child
+raise child_exception_type(errno_num, err_msg)
+FileNotFoundError: [Errno 2] No such file or directory: 'play'
+```
+
+答：你需要先安装 sox 。参见 [安装教程](https://github.com/wzpan/wukong-robot/wiki/install#2-%E5%AE%89%E8%A3%85-sox-) 。
