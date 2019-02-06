@@ -31,4 +31,4 @@
 * [ ] blog 介绍
 * [ ] 文档站点
 * [ ] 自动化测试
-* [ ] README sheilds
+* [ ] README shieds
