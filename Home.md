@@ -6,4 +6,4 @@ Welcome to the wukong-robot wiki!
 * [后台API](api)
 * [常见问题解答](troubleshooting)
 * [用户共享技能插件](https://github.com/wzpan/wukong-contrib/wiki)
-* [迭代历程](changelog)
+* [迭代历程](https://github.com/users/wzpan/projects/1)
