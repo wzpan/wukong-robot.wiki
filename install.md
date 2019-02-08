@@ -35,7 +35,7 @@ pip install -r requirements.txt
 
 ``` bash
 git clone https://github.com/wzpan/snowboy.git  # 使用我fork出来的版本以确保接口兼容
-cd swig/Python
+cd swig/Python3
 make
 cp _snowboydetect.so 悟空的根目录/snowboy/
 ```
