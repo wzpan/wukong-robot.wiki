@@ -6,18 +6,20 @@
 git clone https://github.com/wzpan/wukong-robot.git
 ```
 
-## 2. 安装 sox ：
+## 2. 安装 sox 和 PyAudio：
 
 ### Linux 系统：
 
 ``` bash
 sudo apt-get install python-pyaudio python3-pyaudio sox
+pip install pyaudio
 ```
 
 ### Mac 系统：
 
 ``` bash
 brew install portaudio sox
+pip install pyaudio
 ```
 
 > 如果你没有 Homebrew ，参考[本文](http://brew.sh/)安装
