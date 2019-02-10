@@ -14,6 +14,8 @@ docker pull wzpan/wukong-robot:v1.0.3
 docker run --rm -it -p 5000:5000 --device /dev/snd wzpan/wukong-robot:v1.0.3
 ```
 
+但在这之前，你或许还需要考虑先[加速下 docker](https://www.daocloud.io/mirror#accelerator-doc)。
+
 ## 方式二、手动安装
 
 ### 1. 克隆本仓库：
