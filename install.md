@@ -29,6 +29,8 @@ docker run --rm -it -p 5000:5000 wzpan/wukong-robot:latest
 
 如果遇到 docker 拉取慢的问题，你或许需要考虑先配置好[docker加速器](https://www.daocloud.io/mirror#accelerator-doc)。
 
+`docker run` 完成后，就可以参考 [运行](https://github.com/wzpan/wukong-robot#%E8%BF%90%E8%A1%8C) 一节，启动 wukong-robot 了。
+
 ## 方式二、手动安装
 
 ### 1. 克隆本仓库：
