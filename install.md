@@ -2,9 +2,10 @@
 
 你可以选择 docker 安装或者手动安装两种方式。
 
-* [docker 安装](#一docker-安装)
+* [docker 安装](#方式一docker-安装)
+* [手动安装](#方式二手动安装)
 
-## 一、docker 安装
+## 方式一、docker 安装
 
 docker 镜像安装更适用于 Linux 系统。对于 Windows 和 Mac ，由于底层音频驱动方式不同，没办法实现离线唤醒和语音播放的功能，但后台端的文本或录音的交互依然可用。
 
@@ -13,7 +14,7 @@ docker pull wzpan/wukong-robot:v1.0.3
 docker run --rm -it -p 5000:5000 --device /dev/snd wzpan/wukong-robot:v1.0.3
 ```
 
-## 二、手动安装
+## 方式二、手动安装
 
 ### 1. 克隆本仓库：
 
