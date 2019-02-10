@@ -10,13 +10,13 @@
 docker 镜像安装更适用于 Linux 系统。对于 Windows 和 Mac ，由于底层音频驱动方式不同，没办法实现离线唤醒和语音播放的功能，但后台端的文本或录音的交互依然可用。
 
 ``` sh
-docker pull wzpan/wukong-robot:v1.0.3
+docker pull wzpan/wukong-robot:latest
 ```
 
 对于 Linux 系统，可以将 `/dev/snd` 桥接给 docker，这样可以实现声卡的支持：
 
 ``` sh
-docker run --rm -it -p 5000:5000 --device /dev/snd wzpan/wukong-robot:v1.0.3
+docker run --rm -it -p 5000:5000 --device /dev/snd wzpan/wukong-robot:latest
 ```
 
 而对于 Mac 和 Windows 系统，则只能放弃声卡的支持：
