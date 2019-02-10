@@ -11,10 +11,23 @@ docker 镜像安装更适用于 Linux 系统。对于 Windows 和 Mac ，由于�
 
 ``` sh
 docker pull wzpan/wukong-robot:v1.0.3
+```
+
+对于 Linux 系统，可以将 `/dev/snd` 桥接给 docker，这样可以实现声卡的支持：
+
+``` sh
 docker run --rm -it -p 5000:5000 --device /dev/snd wzpan/wukong-robot:v1.0.3
 ```
 
-但在这之前，你或许还需要考虑先配置好[docker加速器](https://www.daocloud.io/mirror#accelerator-doc)。
+而对于 Mac 和 Windows 系统，则只能放弃声卡的支持：
+
+``` sh
+docker run --rm -it -p 5000:5000 wzpan/wukong-robot:v1.0.3
+```
+
+因此 Mac 系统更推荐手动安装的方式。而 Windows ，则建议装个 Linux 虚拟机来跑 wukong-robot 。
+
+如果遇到 docker 拉取慢的问题，你或许需要考虑先配置好[docker加速器](https://www.daocloud.io/mirror#accelerator-doc)。
 
 ## 方式二、手动安装
 
