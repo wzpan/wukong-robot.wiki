@@ -22,7 +22,7 @@ docker run --rm -it -p 5000:5000 --device /dev/snd wzpan/wukong-robot:latest
 而对于 Mac 和 Windows 系统，则只能放弃声卡的支持：
 
 ``` sh
-docker run --rm -it -p 5000:5000 wzpan/wukong-robot:v1.0.3
+docker run --rm -it -p 5000:5000 wzpan/wukong-robot:latest
 ```
 
 因此 Mac 系统更推荐手动安装的方式。而 Windows ，则建议装个 Linux 虚拟机来跑 wukong-robot 。
