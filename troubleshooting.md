@@ -39,3 +39,9 @@ FileNotFoundError: [Errno 2] No such file or directory: 'play'
 ```
 
 答：你需要先安装 sox 。参见 [安装教程](https://github.com/wzpan/wukong-robot/wiki/install#2-%E5%AE%89%E8%A3%85-sox-) 。
+
+```
+离线唤醒机制初始化失败：[Errno -9996] Invalid input device (no default output device)
+```
+
+答：启动了多个 wukong-robot 了。请参见 [退出](https://wukong.hahack.com/#/kill?id=%e5%a6%82%e6%9e%9c-wukong-robot-%e6%ad%a3%e5%9c%a8%e5%90%8e%e5%8f%b0%e5%b7%a5%e4%bd%9c) ，kill 掉所有后台的 wukong 进程。
