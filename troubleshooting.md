@@ -1,6 +1,7 @@
 # 常见问题解答
 
 * [启动报错](#启动报错)
+* [使用问题](#使用问题)
 
 ## 启动报错
 
@@ -45,3 +46,13 @@ FileNotFoundError: [Errno 2] No such file or directory: 'play'
 ```
 
 答：启动了多个 wukong-robot 了。请参见 [退出](https://wukong.hahack.com/#/kill?id=%e5%a6%82%e6%9e%9c-wukong-robot-%e6%ad%a3%e5%9c%a8%e5%90%8e%e5%8f%b0%e5%b7%a5%e4%bd%9c) ，kill 掉所有后台的 wukong 进程。
+
+## 使用问题
+
+播放音乐的时候，没有声音。
+
+答：你需要安装 mp3 的 sox 解码库：
+
+``` bash
+sudo apt-get install libsox-fmt-all
+```
