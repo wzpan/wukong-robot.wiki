@@ -38,7 +38,7 @@ raise child_exception_type(errno_num, err_msg)
 FileNotFoundError: [Errno 2] No such file or directory: 'play'
 ```
 
-答：你需要先安装 sox 。参见 [安装教程](https://github.com/wzpan/wukong-robot/wiki/install#2-%E5%AE%89%E8%A3%85-sox-) 。
+答：你需要先安装 sox 。参见 [安装教程](https://wukong.hahack.com/#/install?id=%E6%96%B9%E5%BC%8F%E4%BA%8C%EF%BC%9A%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85) 。
 
 ```
 离线唤醒机制初始化失败：[Errno -9996] Invalid input device (no default output device)
