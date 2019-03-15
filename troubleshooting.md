@@ -66,3 +66,17 @@ FileNotFoundError: [Errno 2] No such file or directory: 'play'
 ``` bash
 sudo apt-get install libsox-fmt-all
 ```
+
+使用过程中遇到如下的警告：
+
+``` bash
+statistic not specified in profile, defaulting to 'True'
+```
+
+随着 wukong-robot 的版本迭代，难免会新增加一些配置项。而用户自己的配置项已经是写到一个本地的文件，更新程序是无法直接获取和修改用户的本地配置的。所以为了做好向下兼容，对一些新增的配置项，一般都会取一个默认值。但毕竟是缺了这个配置，所以 wukong-robot 会发出这个警告。
+
+解决办法是在配置文件（~/.wukong/config.yml）中增加这个配置以消除警告即可。例如针对 `statistic` 配置项：
+
+``` yaml
+statistic: True
+```
