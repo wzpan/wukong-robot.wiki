@@ -26,11 +26,17 @@ ImportError: No module named _snowboydetect
 2. 确保用上了平台可用的 _snowboydetect.so 包。建议[自行编译](https://wukong.hahack.com/#/install?id=_4-%E7%BC%96%E8%AF%91-_snowboydetectso)一个。
 
 ```
-2019-02-26 21:58:52,491 - robot.plugin_loader - INFO - 插件 YouDaoFanYi 加载成功
-2019-02-26 21:58:52,496 - robot.Brain - INFO - 已激活插件：['cleancache', 'email', 'poem', 'baidufm', 'mqttPub', 'direction', 'emailmypc', 'halt', 'homeassistant', 'headline_news', 'Lamp', 'pi_status', 'reboot', 'roadcondition', 'speak_ip', 'speak_temperature', 'wol', 'youdao']
-2019-02-26 21:58:53,572 - robot.TTS - INFO - baidu-tts 语音合成成功，合成路径：/tmp/tmp4vev4mop.mp3
-connect(2) call to /tmp/jack-1000/default/jack_0 failed (err=No such file or directory)
-attempt to connect to server failed 
+Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 924
+Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 924
+Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 934
+Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 934
+Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 934
+Cannot connect to server socket err = No such file or directory
+Cannot connect to server request channel
+jack server is not running or cannot be started
+JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+JackShmReadWritePtr::~JackShmReadWritePtr - Init not done for -1, skipping unlock
+Cannot connect to server socket err = No such file or directory
 ```
 
 答：不影响功能，只是pulseaudio的告警，可以忽略。
