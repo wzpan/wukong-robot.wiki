@@ -4,7 +4,7 @@
 
 ### 主要变更
 
-1. `Player` 模块下封装了一个通用的 `[MusicPlayer](https://github.com/wzpan/wukong-robot/blob/master/robot/Player.py#L114)` 类，提供了暂停、播放、上一首、下一首及音量控制的基本能力。
+1. `Player` 模块下封装了一个通用的 [MusicPlayer](https://github.com/wzpan/wukong-robot/blob/master/robot/Player.py#L114) 类，提供了暂停、播放、上一首、下一首及音量控制的基本能力。
 2. `say()` 方法新增了 `wait` 参数，可以用于将异步语音提示改为同步语音提示，避免与后面添加的音频混到一起。
 3. 修改了音量调节的实现，改成了直接修改系统音量。这带来的好处是可以免重新播放，直接修改播放中的音乐的音量。
 
@@ -12,7 +12,7 @@
 
 #### 1. 新的 `MusicPlayer` 类
 
-`Player` 模块下封装了一个通用的 `[MusicPlayer](https://github.com/wzpan/wukong-robot/blob/master/robot/Player.py#L114)` 类，提供了暂停、播放、上一首、下一首及音量控制的基本能力。
+`Player` 模块下封装了一个通用的 [MusicPlayer](https://github.com/wzpan/wukong-robot/blob/master/robot/Player.py#L114) 类，提供了暂停、播放、上一首、下一首及音量控制的基本能力。
 
 当你想自己写播放器时，你只需要准备好音乐播放列表，然后就可以调用这个类的构造函数，然后跟其他插件一样实现几个基本方法即可。
 
