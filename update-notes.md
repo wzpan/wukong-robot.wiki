@@ -1,5 +1,11 @@
 # 主仓库更新说明
 
+## 1.8.1
+
+### 主要变更
+
+去掉 Player 模块中 Python 3.7 以上才能使用的 `subprocess.run` 的 `encoding` 参数，改为兼容 3.5 的 `universal_newlines` 参数。
+
 ## 1.8.0
 
 ### 主要变更
