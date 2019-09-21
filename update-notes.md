@@ -1,5 +1,9 @@
 # 主仓库更新说明
 
+## 1.8.2
+
+SoxPlayer 支持播放网络音频，以支持 [WangYiYun](https://wukong.hahack.com/#/contrib?id=wangyiyun) 等插件直接调用并播放远程音乐。
+
 ## 1.8.1
 
 ### 主要变更
