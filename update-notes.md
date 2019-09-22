@@ -1,5 +1,11 @@
 # 主仓库更新说明
 
+## 1.8.3
+
+移除了 Conversation 类的 `play` 方法废弃的 volume 参数。
+
+音乐插件要实现调节音量，可以继承 MusicPlayer ，里头提供了直接修改系统音量的方法。
+
 ## 1.8.2
 
 SoxPlayer 支持播放网络音频，以支持 [WangYiYun](https://wukong.hahack.com/#/contrib?id=wangyiyun) 等插件直接调用并播放远程音乐。
