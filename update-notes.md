@@ -2,7 +2,7 @@
 
 ## 1.8.3
 
-移除了 Conversation 类的 `play` 方法废弃的 volume 参数。
+移除了 Conversation 类的 `play` 方法废弃的 `volume` 参数。
 
 音乐插件要实现调节音量，可以继承 MusicPlayer ，里头提供了直接修改系统音量的方法。
 
