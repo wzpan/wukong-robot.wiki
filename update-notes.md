@@ -1,5 +1,15 @@
 # 主仓库更新说明
 
+## 1.9.0
+
+在 1.9.0 中，wukong-robot 引入了 [AnyQ](https://github.com/baidu/AnyQ) 作为一种全新的本地聊天机器人的方案。不仅加快了对话的响应速度，用户还可以非常方便地在后台管理端定制和完善更多的问答，并贡献他们的QA集，一起使得 wukong-robot 更加智能！
+
+![](https://hahack-1253537070.cos.ap-chengdu.myqcloud.com/images/wukong-docs/qa.png)
+
+详见：
+
+- [在 wukong-robot 中使用 AnyQ](https://wukong.hahack.com/#/anyq)。
+
 ## 1.8.3
 
 移除了 Conversation 类的 `play` 方法废弃的 `volume` 参数。
