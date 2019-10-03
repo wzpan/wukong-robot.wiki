@@ -1,5 +1,17 @@
 # 主仓库更新说明
 
+## 1.9.2
+
+新增基于 [HanTTS](https://github.com/junzew/HanTTS) 的本地 TTS 服务，减少了等待 TTS 合成的耗时，并且支持用户自己录制语音！
+
+详见：[HanTTS 安装](https://wukong.hahack.com/#/install?id=hantts-安装（可选）) 。
+
+## 1.9.1
+
+wukong.py 新增 upload 命令，支持独立进程上传 QA 集 ，以避免重建 AnyQ 的 solr 索引时卡住主线程。
+
+详见：[QA 集配置（非 GUI 方式）](https://wukong.hahack.com/#/anyq?id=qa-%e9%9b%86%e9%85%8d%e7%bd%ae%ef%bc%88%e9%9d%9e-gui-%e6%96%b9%e5%bc%8f%ef%bc%89)
+
 ## 1.9.0
 
 在 1.9.0 中，wukong-robot 引入了 [AnyQ](https://github.com/baidu/AnyQ) 作为一种全新的本地聊天机器人的方案。不仅加快了对话的响应速度，用户还可以非常方便地在后台管理端定制和完善更多的问答，并贡献他们的QA集，一起使得 wukong-robot 更加智能！
