@@ -1,5 +1,59 @@
 # 主仓库更新说明
 
+## 1.9.3
+
+### 主要变更
+
+1. 新增极速版百度ASR，体验前所未有的高速语音识别;
+2. 将讯飞TTS改为新的流式版接口，不再需要设置 ip 白名单；
+3. wukong.py 新增 `train` 命令，支持命令行训练 snowboy 唤醒词。
+
+### 详细说明
+
+#### 1. 极速版百度 ASR
+
+在 1.9.3 版本中，`baidu_yuyin` 新增了一个 `dev_pid` 配置（老用户请自行加入）：
+
+``` yaml
+# 百度语音服务
+# http://yuyin.baidu.com/
+baidu_yuyin:
+    appid: 'APPID'  # 建议使用自己的百度语音账户 APPID
+    api_key: 'API_KEY'
+    secret_key: 'SECRET_KEY'
+    dev_pid: 1936   # 1936: 普通话远场，1536：普通话(支持简单的英文识别)， 80001：ASR极速版（请使用自己的百度语音账户再使用）
+    per: 1  # 发音人选择 0：女生；1：男生；3：度逍遥；4：度丫丫
+    lan: 'zh'
+```
+
+当设为 80001 时，将使用极速版 ASR 。
+
+> 注意：极速版 ASR 有[限额](https://ai.baidu.com/docs#/ASR-Pricing/f839378c)，超出将收费。为了不影响体验，请务必自行注册一个百度语音服务账号，使用自己的 APPID 再使用极速版 ASR 。
+
+#### 2. 科大讯飞流式 TTS
+
+科大讯飞已废弃了普通版 TTS 接口，所以在 1.9.3 中，XunfeiTTS 改成了新的流式版 TTS 。
+
+在 1.9.3 中，`xunfei_yuyin` 的配置项也发生了变更。去除了 `asr_api_key` 和 `tts_api_key` ，统一成了 `api_key` 。
+
+``` yaml
+xunfei_yuyin:
+    appid: 'APPID'
+    api_key: 'API_KEY'  # 语音听写
+    api_secret: 'API_SECRET'
+    voice: 'xiaoyan'  # 全部可选：https://console.xfyun.cn/services/tts
+```
+
+#### 3. wukong.py 的 `train` 命令
+
+在 1.9.3 中，wukong.py 新增了一个 `train` 命令，以实现命令行式训练唤醒词。这给那些没有外接显示器的树莓派用户而言带来了很大的便利。
+
+详见：[安装-更新唤醒词](https://wukong.hahack.com/#/install?id=_6-%e6%9b%b4%e6%96%b0%e5%94%a4%e9%86%92%e8%af%8d%ef%bc%88%e5%8f%af%e9%80%89%ef%bc%8c%e6%a0%91%e8%8e%93%e6%b4%be%e5%bf%85%e9%a1%bb%ef%bc%89)。
+
+### 感谢
+
+本次版本感谢 [@tonytan1701](https://github.com/wzpan/wukong-robot/issues?q=is%3Apr+author%3Atonytan1701) 贡献了百度极速版 ASR 和 `train` 命令的 PR 。
+
 ## 1.9.2
 
 新增基于 [HanTTS](https://github.com/junzew/HanTTS) 的本地 TTS 服务，减少了等待 TTS 合成的耗时，并且支持用户自己录制语音！
