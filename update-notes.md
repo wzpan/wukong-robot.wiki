@@ -1,5 +1,19 @@
 # 主仓库更新说明
 
+## 2.0.0（代号：哪吒）
+
+### 主要变更
+
+未来已来。wukong-robot 支持全新的唤醒方式：脑机唤醒。
+
+唤醒效果：https://www.bilibili.com/video/av76739580/
+
+使用方式见 [脑机](https://wukong.hahack.com/#/bci) 。
+
+### 其他调整
+
+自 2.0.0 开始，wukong-robot 的每一个大版本将会使用一个与神话相关的名词作为命名代号。2.0.0 的代号是 “[哪吒](https://baike.baidu.com/item/%E5%93%AA%E5%90%92/35250?fr=aladdin)” 。
+
 ## 1.9.3
 
 ### 主要变更
