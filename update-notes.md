@@ -1,5 +1,50 @@
 # 主仓库更新说明
 
+## 2.1.0（代号：敖丙）
+
+### 主要变更
+
+从这个版本开始，wukong-robot 的任一插件的命中规则，均可在配置文件中以正则表达式的形式自行扩充。
+
+例如，如果用户希望使用 “芝麻开门” 指令来唤醒电脑（[WOL 插件](https://wukong.hahack.com/#/contrib?id=wol)），可以在 `config.yml` 中，为 WOL 插件的配置增加一个 `patterns` 配置：
+
+``` yaml
+# WOL启动
+wol:
+    ip: '局域网广播地址或指定电脑IP地址'
+    mac: '电脑MAC地址'
+    patterns: ['芝麻开门']  # 必须为数组形式
+```
+
+之后即可在唤醒wukong-robot后，实现类似这样的交互：
+
+* 用户：芝麻开门
+* 悟空：启动成功 
+
+`patterns` 里面的值允许为正则表达式，以实现更灵活的命中规则。例如，若给 [Hass 插件](https://wukong.hahack.com/#/contrib?id=hass) 添加如下的正则表达式：
+
+``` yaml
+hass:
+    url: "http://ip地址"   #切记加上http://，ip或者域名为你的homeassistant的主机
+    port: "8123"             # 端口为你的homeassistant的端口和网页端口一样
+    key: "Bearer XXXXXXX" # 密钥
+    patterns:
+        - ".*开.*灯"
+        - ".*关.*灯"
+        - ".*灯.*开"
+        - ".*灯.*开"
+```
+
+那么以下的命令都会触发 Hass 插件的技能：
+
+* 帮我打开灯
+* 开灯
+* 开下灯
+* 把灯开了
+* 帮我关灯
+* 关灯
+* 把灯关了
+
 ## 2.0.1
 
 ### 主要变更
