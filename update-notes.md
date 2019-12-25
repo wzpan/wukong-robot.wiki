@@ -45,6 +45,8 @@ hass:
 * 关灯
 * 把灯关了
 
+![](https://hahack-1253537070.cos.ap-chengdu.myqcloud.com/images/wukong-docs/hass-7.png)
+
 ## 2.0.1
 
 ### 主要变更
