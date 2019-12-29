@@ -11,6 +11,8 @@ Google AIY Voice Kit 上运行效果：https://www.bilibili.com/video/av81173082
 - 按 Voice Kit 上的按钮，可以唤醒 wukong-robot ；
 - 支持 Google AIY Voice Kit 及 Respeaker 2 Mics HAT 的呼吸灯特效。
 
+安装配置过程详见：https://wukong.hahack.com/#/mic-choices?id=google-aiy-voice-kit
+
 ### 相关配置
 
 ``` yaml
