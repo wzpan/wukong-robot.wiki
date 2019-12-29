@@ -1,5 +1,25 @@
 # 主仓库更新说明
 
+## 2.1.1
+
+### 主要变更
+
+新增对 [Google AIY Voice Kit](https://aiyprojects.withgoogle.com/voice) 以及 [Respeaker 2 Mics HAT](http://wiki.seeedstudio.com/ReSpeaker_2_Mics_Pi_HAT/) 呼吸灯的支持。
+
+- 按 Voice Kit 上的按钮，可以唤醒 wukong-robot ；
+- 支持 Google AIY Voice Kit 及 Respeaker 2 Mics HAT 的呼吸灯特效。
+
+### 相关配置
+
+``` yaml
+# 是否展示灯光效果
+# 支持 Respeaker 2 Mics 和 Google AIY Voice Kit 两种
+# 必须具备相应的硬件和驱动
+LED:
+    enable: true
+    type: aiy  # aiy: Google AIY Voice Kit; respeaker：respeaker 2Mics
+```
+
 ## 2.1.0（代号：敖丙）
 
 ### 主要变更
