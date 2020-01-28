@@ -11,7 +11,7 @@
 
 3. 命中技能的气泡，文本中不再包含 `[技能名]` 的字样，而是以徽章（badge）的形式展示在气泡右下角。
 
-  ![技能badge](https://hahack-1253537070.cos.ap-chengdu.myqcloud.com/images/wukong-docs/plugin-badge.gif)
+  ![技能badge](https://hahack-1253537070.cos.ap-chengdu.myqcloud.com/images/wukong-docs/plugin-badge.png)
 
 ## 2.1.2 
 
