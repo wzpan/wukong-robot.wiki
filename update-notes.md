@@ -4,7 +4,7 @@
 
 ### 主要变更
 
-1. 首页不再定期轮询后端历史聊天记录，而是改为 [coroutine](https://github.com/tornadoweb/tornado/tree/stable/demos/chat) 的方式实现，较少了不必要的请求浪费，降低了管理端负载。
+1. 首页不再定期轮询后端历史聊天记录，而是改为 [coroutine](https://github.com/tornadoweb/tornado/tree/stable/demos/chat) 的方式实现，减少了不必要的请求浪费，降低了管理端负载。
 2. 首页的大图加入了fancybox，支持直接点击会话气泡里的图片查看大图。
 
   ![fancybox特效](https://hahack-1253537070.cos.ap-chengdu.myqcloud.com/images/wukong-docs/fancybox.gif)
