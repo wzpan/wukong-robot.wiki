@@ -5,6 +5,8 @@
 
 ## 启动报错
 
+### No module named _snowboydetect
+
 ```
 Traceback (most recent call last):
 File "wukong.py", line 2, in 
@@ -25,6 +27,8 @@ ImportError: No module named _snowboydetect
 1. 使用 Python 3 执行本程序；
 2. 确保用上了平台可用的 _snowboydetect.so 包。建议[自行编译](https://wukong.hahack.com/#/install?id=_4-%E7%BC%96%E8%AF%91-_snowboydetectso)一个。
 
+### jack server is not running or cannot be started
+
 ```
 Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 924
 Expression 'alsa_snd_pcm_hw_params_set_period_size_near( pcm, hwParams, &alsaPeriodFrames, &dir )' failed in 'src/hostapi/alsa/pa_linux_alsa.c', line: 924
@@ -40,6 +44,8 @@ Cannot connect to server socket err = No such file or directory
 ```
 
 答：不影响功能，只是pulseaudio的告警，可以忽略。
+
+### No such file or directory: 'play'
 
 ```
 Exception in thread Thread-6:
@@ -65,6 +71,8 @@ FileNotFoundError: [Errno 2] No such file or directory: 'play'
 
 ## 使用问题
 
+### 播放音乐没有声音
+
 播放音乐的时候，没有声音。
 
 答：你需要安装 mp3 的 sox 解码库：
@@ -72,6 +80,72 @@ FileNotFoundError: [Errno 2] No such file or directory: 'play'
 ``` bash
 sudo apt-get install libsox-fmt-all
 ```
+
+### 语音卡着播放不出来
+
+有用户遇到语音卡着没有播出来的问题（例如 issue #94、#113），问题可能为 alsa 和 pulseaudio 冲突导致。
+
+解决办法：
+
+1. 备份 /etc/pulse/default.pa 文件：
+
+   ``` bash
+   sudo cp /etc/pulse/default.pa /etc/pulse/default_backup.pa
+   ```
+
+2. 编辑 /etc/pulse/default.pa 文件：
+
+    ```
+    ### Load audio drivers statically
+    ### (it's probably better to not load these drivers manually, but instead
+    ### use module-udev-detect -- see below -- for doing this automatically)
+    #load-module module-alsa-sink
+    #load-module module-alsa-source device=hw:1,0
+    #load-module module-oss device="/dev/dsp" sink_name=output source_name=input
+    #load-module module-oss-mmap device="/dev/dsp" sink_name=output source_name=input
+    #load-module module-null-sink
+    #load-module module-pipe-sink
+    ```
+
+    找到这一段，改为：
+
+    ```
+    ### Load audio drivers statically
+    ### (it's probably better to not load these drivers manually, but instead
+    ### use module-udev-detect -- see below -- for doing this automatically)
+    load-module module-alsa-sink device=dmixed
+    load-module module-alsa-source device=dsnoop
+    #load-module module-oss device="/dev/dsp" sink_name=output source_name=input
+    #load-module module-oss-mmap device="/dev/dsp" sink_name=output source_name=input
+    load-module module-null-sink
+    load-module module-pipe-sink
+    ```
+
+    再找到这一段：
+
+    ```
+    ### Automatically load driver modules depending on the hardware available
+    .ifexists module-udev-detect.so
+    load-module module-udev-detect
+    .else
+    ### Use the static hardware detection module (for systems that lack udev support)
+    load-module module-detect
+    .endif
+    ```
+
+    注释掉第3行，第6行：
+
+    ```
+    ### Automatically load driver modules depending on the hardware available
+    .ifexists module-udev-detect.so
+    #load-module module-udev-detect
+    .else
+    ### Use the static hardware detection module (for systems that lack udev support)
+    #load-module module-detect
+    .endif
+    ```
+
+### XXX not specified in profile
 
 使用过程中遇到如下的警告：
 
