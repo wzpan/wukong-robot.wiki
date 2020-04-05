@@ -83,7 +83,7 @@ sudo apt-get install libsox-fmt-all
 
 ### 语音卡着播放不出来
 
-有用户遇到语音卡着没有播出来的问题（例如 issue #94、#113），问题可能为 alsa 和 pulseaudio 冲突导致。
+有 Respeaker 用户遇到语音卡着没有播出来的问题（例如 issue #94、#113），问题可能为 alsa 和 pulseaudio 冲突导致。
 
 解决办法：
 
