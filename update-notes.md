@@ -4,7 +4,7 @@
 
 ### 主要变更
 
-修复邮箱验证问题（#119）。
+修复邮箱验证问题（[#119](https://github.com/wzpan/wukong-robot/issues/119)）。
 
 ## 2.2.1
 
