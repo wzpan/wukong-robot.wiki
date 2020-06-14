@@ -1,5 +1,27 @@
 # 主仓库更新说明
 
+## 2.3.0
+
+### 主要变更
+
+由于百度 UNIT 服务已将 QPS 调整为 1 ，导致很多用户遇到了频率限制（例如 [#125](https://github.com/wzpan/wukong-robot/issues/125)）。为了解决这个问题，2.3.0 版本支持配置使用自己的百度 UNIT 账户。
+
+``` yaml
+nlu_engine: unit
+
+# 百度 UNIT
+unit:
+    # 在 https://ai.baidu.com/unit 里注册创建一个机器人
+    # 得到一个机器人 ID ，
+    # 然后访问下面页面获取 API Key 和 Secret Key：
+    # https://console.bce.baidu.com/ai/#/ai/unit/app/list
+    service_id: '你的机器人ID'
+    api_key: '你的api_key'
+    secret_key: '你的secret_key'
+```
+
+使用了自己的账户后，账户默认不会带上其他用户训练的第三方 UNIT 技能。可以通过加入 QQ 群(群号：580447290)，在群公告中获取最新的技能分享码自行训练。
+
 ## 2.2.2
 
 ### 主要变更
