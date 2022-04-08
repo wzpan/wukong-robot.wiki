@@ -2,7 +2,7 @@
 
 ## 2.5.0
 
-默认端口号改为5001, 避免跟 macOS Monterey 的 AirPlay 端口冲突。
+默认端口号改为 5001 , 避免跟 macOS Monterey 的 AirPlay 端口冲突。
 
 变更原因：
 
