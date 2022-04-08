@@ -10,9 +10,9 @@
 
 ## 2.4.5
 
-针对 macOS Big Sur 以上的系统暂时移除沉浸模式。
+针对 macOS Big Sur 以上的系统暂时移除本地播放器的沉浸模式。
 
-由于 Big Sur 以上 Mac 系统的 pkill 无法正常暂停音频，因此对于 macOS 系统，改成直接停止播放，不再支持沉浸模式。Linux 系统暂时不受影响。
+由于 Big Sur 以上 Mac 系统的 pkill 无法正常暂停音频，因此对于 macOS 系统，LocalPlayer 插件改成直接停止播放，不再支持沉浸模式。Linux 系统暂时不受影响。
 
 ## 2.4.4
 
