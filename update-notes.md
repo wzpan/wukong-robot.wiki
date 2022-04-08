@@ -1,5 +1,16 @@
 # 主仓库更新说明
 
+## 2.5.0
+
+默认端口号改为5001, 避免跟 macOS Monterey 的 AirPlay 端口冲突。
+
+变更原因：
+
+由于 macOS Monterey 的 AirPlay 占用 `5000` 端口，并且服务默认开启。因此 mac 用户升级上来后，使用
+wukong-robot 时会发现无法打开 <localhost:5000> 后台管理端。因此，本次更新将把 wukong-robot 的
+默认端口号改为 5001 。对于老用户，只需要把 ~/.wukong/config.yml 配置里的 `port` 选项改为 `5001`
+或者其他非 `5000` 端口即可解决。
+
 ## 2.4.7
 
 修复websocket-client在多线程下的并发问题; 修复讯飞TTS的全局变量未定义的bug。
