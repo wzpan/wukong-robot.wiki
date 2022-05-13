@@ -3,7 +3,7 @@
 ## 2.5.2
 
 1. 修复勿扰模式不能使用的问题。
-2. 增加微软 Azure 语音的支持，感谢 @phoenixsfly 。
+2. 增加微软 Azure 语音的支持（[#170](https://github.com/wzpan/wukong-robot/pull/170)），感谢 @phoenixsfly 。
 
 ## 2.5.1
 
