@@ -1,5 +1,48 @@
 # 主仓库更新说明
 
+## 3.0.0
+
+在 3.0.0 中，wukong-robot 带来了大量更新和 bugfix ：
+
+0. 新增 [Porcupine](https://github.com/Picovoice/porcupine) 离线唤醒引擎，识别准确率相比 snowboy 有显著提升（见 Porcupine 的 [benchmark](https://picovoice.ai/docs/benchmark/wake-word/)），并且支持在线训练唤醒词（每个账户可免费训练3个）。
+1. 聊天机器人增加百度UNIT聊天技能，弥补聊天机器人缺少的不足。
+2. 增加 [LifeCycleHandler](https://github.com/wzpan/wukong-robot/blob/master/robot/LifeCycleHandler.py) ，将整个机器人的生命周期关键事件收归到这里处理，方便在里头添加更多业务逻辑。
+3. 移除极少数人才会用到的勿扰模式唤醒词，不再提供热词激活勿扰模式的开关。
+4. 增加对[行空板]（https://unihiker.com）的支持，包括提供特别定制的GUI以及摇一摇唤醒能力。
+5. 修复本地音乐播放器停止播放后，聊天时又会再次播放的bug。
+
+### 切换 Porcupine
+
+对于老版本用户，更新到 3.0.0 后，如果希望尝试 Porcupine 的离线唤醒功能，可以在配置文件中新增如下配置：
+
+``` yaml
+# 热词唤醒机制
+# 可选值：
+# porcupine（推荐）
+# snowboy
+detector: porcupine
+
+# porcupine 离线唤醒
+# 登录 https://console.picovoice.ai/
+# 可以获取 access_key 和训练自己的唤醒词
+porcupine: 
+    keyword:
+        - 'porcupine'
+    keyword_paths:
+        # 支持追加多个唤醒词
+        # 自定义唤醒词请放到 $HOME/.wukong 目录中
+        # - 'spiderman.ppn'
+    access_key: '在这里粘贴你的 access_key'
+```
+
+注意你需要先到 https://console.picovoice.ai/ 注册一个账号，获得 `access_key` 后才能使用 Porcupine 。
+
+完成配置后，你就可以使用唤醒词 `porcupine` 来唤醒 wukong-robot 。当然，自定义唤醒词也是 OK 的，详见 [修改 Porcupine 的唤醒词](https://wukong.hahack.com/#/tips?id=_22-%e4%bf%ae%e6%94%b9-porcupine-%e7%9a%84%e5%94%a4%e9%86%92%e8%af%8d) 。
+
+### 如何使用行空板
+
+详见 [硬件选购建议-行空板](https://wukong.hahack.com/#/mic-choices?id=%e8%a1%8c%e7%a9%ba%e6%9d%bf) 。
+
 ## 2.5.4
 
 修复服务端保存配置提示YAML解析失败的问题。
