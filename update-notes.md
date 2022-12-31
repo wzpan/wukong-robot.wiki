@@ -8,7 +8,7 @@
 1. 聊天机器人增加百度UNIT聊天技能，弥补聊天机器人缺少的不足。
 2. 增加 [LifeCycleHandler](https://github.com/wzpan/wukong-robot/blob/master/robot/LifeCycleHandler.py) ，将整个机器人的生命周期关键事件收归到这里处理，方便在里头添加更多业务逻辑。
 3. 移除极少数人才会用到的勿扰模式唤醒词，不再提供热词激活勿扰模式的开关。
-4. 增加对[行空板]（https://unihiker.com）的支持，包括提供特别定制的GUI以及摇一摇唤醒能力。
+4. 增加对[行空板](https://unihiker.com)的支持，包括提供特别定制的GUI以及摇一摇唤醒能力。
 5. 修复本地音乐播放器停止播放后，聊天时又会再次播放的bug。
 
 ### 切换 Porcupine
