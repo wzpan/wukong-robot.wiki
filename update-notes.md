@@ -6,15 +6,7 @@
 
 使用前请先在 config.yml 中增加如下配置：
 
-```
-# 聊天机器人
-# 可选值：
-# unit      - 百度UNIT（推荐）
-# openai    - OPENAI
-# anyq      - AnyQ
-# tuling    - 图灵机器人
-robot: 
-
+``` yaml
 # OpenAI(GPT3) 机器人
 # 使用科学上网工具到 https://platform.openai.com
 # 注册一个账号，获得 openai_api_key 后填到下面的配置中即可
@@ -36,6 +28,18 @@ openai:
     presence_penalty: 0.0
     #-2.0 ~ 2.0 之间的数字，正值会根据到目前为止是否出现在文本中来惩罚新 tokens，从而增加模型谈论新主题的可能性
     stop_ai: 'stop'
+```
+
+然后即可在 config.yml 中修改使用的对话机器人为 `openai`:
+
+``` yaml
+# 聊天机器人
+# 可选值：
+# unit      - 百度UNIT（推荐）
+# openai    - OPENAI
+# anyq      - AnyQ
+# tuling    - 图灵机器人
+robot: openai
 ```
 
 2. Camera 插件拍照避免念出url。
