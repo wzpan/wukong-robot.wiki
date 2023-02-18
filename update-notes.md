@@ -1,5 +1,19 @@
 # 主仓库更新说明
 
+## 3.1.1
+
+1. 将TTS超长截断文本作为可选项（默认超长会截断）。并将“后面的内容太长了，我就不念了”单独抽成一句语音，方便缓存。
+
+``` yaml
+# 文本超过一定字符数后是否截断
+trim_too_long_text: true
+max_text_length: 128
+```
+
+2. 后台管理端支持折行展示
+
+![](https://wzpan-1253537070.cos.ap-guangzhou.myqcloud.com/misc/wukong-robot-breakline.png)
+
 ## 3.1.0
 
 1. 新增 OpenAI GPT3 聊天对话机器人。
