@@ -1,5 +1,40 @@
 # 主仓库更新说明
 
+## 3.2.0
+
+1. 增加 ChatGPT 对话能力支持。通过配置文件中指定 openai 的模型为 `gpt-3.5-turbo` 或者 `gpt-3.5-turbo-0301` 即可开启 ChatGPT 对话服务。示例：
+
+``` yaml
+openai:
+    openai_api_key: 'sk-xxxxxxxxxxxxxxxxxxxxxxxxxx'
+    # 参数指定将生成文本的模型类型。默认情况下，OpenAI 提供了几个模型供您选择，您可以在此处查看。此外，您甚至可以创建自己的模型，但这超出了本教程的范围。https://beta.openai.com/docs/models/overview
+    model: 'gpt-3.5-turbo'
+    # 在前面加的一段前缀
+    prefix: '请用200字回答：'
+    ...
+```
+
+备注：两个模型的区别如下：
+
+- gpt-3.5-turbo：ChatGPT 官网所使用的模型；
+- gpt-3.5-turbo-0301：OpenAI 在 2023.3.1 发布的新模型，带来了一些改进。不过可能没有老模型稳定。
+
+2. openai 新增 `prefix` 配置，用于在把问题提交给 openai / ChatGPT 前增加一段前缀文本，例如可以利用来限制一下长度 “请用200字回答：” 。
+3. 增加 OpenAI Whisper ASR 服务，在配置文件中将 ASR 服务指定为 `openai` 即可。示例：
+
+``` yaml
+# 语音识别服务配置
+# 可选值：
+# baidu-asr     - 百度在线语音识别
+# xunfei-asr    - 讯飞语音识别
+# ali-asr       - 阿里语音识别
+# tencent-asr   - 腾讯云语音识别（推荐）
+# azure-asr     - 微软语音识别
+# openai        - OpenAI Whisper
+asr_engine: openai
+```
+
+
 ## 3.1.3
 
 1. 修复相机插件不展示图片的问题。（[#194](https://github.com/wzpan/wukong-robot/issues/194))
