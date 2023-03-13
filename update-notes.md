@@ -4,7 +4,7 @@
 
 1. OpenAI 支持设置代理。提供了 `proxy` 和 `api_base` 两种方式来帮助用户解决 OpenAI 接口无法直接访问的问题。新的配置如下：
 
-```
+``` yaml
 openai:
     openai_api_key: 'sk-xxxxxxxxxxxxxxxxxxxxxxxxxx'
     # 参数指定将生成文本的模型类型。默认情况下，OpenAI 提供了几个模型供您选择，您可以在此处查看。此外，您甚至可以创建自己的模型，但这超出了本教程的范围。https://beta.openai.com/docs/models/overview
