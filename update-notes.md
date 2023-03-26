@@ -2,6 +2,8 @@
 
 ## 3.4.0
 
+在本次更新，子线程播放队列和提醒插件里的cron规则和interval规则解析代码均由 ChatGPT 辅助生成。特别感谢 ChatGPT 的协助！
+
 ### Features
 
 * 增加提醒插件。 ([a7fb270](https://github.com/wzpan/wukong-robot/commit/a7fb270819c36aea8986f1017b36d39268596952))
@@ -72,10 +74,6 @@
 ### Fixes
 
 * 不二次判断Unit的意图([#200](https://github.com/wzpan/wukong-robot/issues/200)) ([c59ce14](https://github.com/wzpan/wukong-robot/commit/c59ce14918519bf69e98e5c4a32b7761141504f1))
-
-### 特别感谢
-
-在本次更新，子线程播放队列和提醒插件里的cron规则和interval规则解析代码均由 ChatGPT 辅助生成。特别感谢 ChatGPT 的协助！
 
 ## 3.3.0
 
