@@ -1,5 +1,82 @@
 # 主仓库更新说明
 
+## 3.4.0
+
+### Features
+
+* 增加提醒插件。 ([a7fb270](https://github.com/wzpan/wukong-robot/commit/a7fb270819c36aea8986f1017b36d39268596952))
+* 为音频播放增加一个子线程队列, 去除wait参数([#208](https://github.com/wzpan/wukong-robot/issues/208))
+* ChatGPT 支持上下文对话([#209](https://github.com/wzpan/wukong-robot/issues/209), [#193](https://github.com/wzpan/wukong-robot/issues/193)) ([0068c9a](https://github.com/wzpan/wukong-robot/commit/0068c9a9b1443c5e29f69aab0f2e7760d9b75d78))
+
+#### 增加提醒插件
+
+新增了 `Reminder` 官方插件，支持定时提醒和周期式提醒。详见 [Reminder文档](https://wukong.hahack.com/#/official?id=reminder) 。
+
+示例：
+
+1. 设置定时提醒
+
+- 用户：10分钟后提醒我吃饭。
+- 悟空：好的，已为您添加提醒：时间：2023-03-26|13:05:54，事项：吃饭。
+
+2. 设置周期提醒
+
+- 用户：每周一上午7点半提醒我起床。
+- 悟空：好的，已为您添加提醒：时间：每周一上午七点半, 事项：起床。
+
+3. 检查提醒
+
+- 用户：我有多少个提醒？
+- 悟空：您当前有2个提醒。第1个提醒内容是时间：2023-03-26|13:05:54，事项：吃饭。第2个提醒内容是时间：每周一上午七点半, 事项：起床。
+
+4. 删除提醒
+
+- 用户：删除提醒。
+- 悟空：您当前有2个提醒。第1个提醒内容是时间：2023-03-26|13:05:54，事项：吃饭。第2个提醒内容是时间：每周一上午七点半, 事项：起床。要删除哪个提醒呢？
+- 用户：第二个。
+- 悟空：好的，已删除该提醒。
+
+
+#### 为音频播放增加一个子线程队列, 去除wait参数
+
+在 3.4.0 以前，Player 提供了 `onCompleted` 和 `wait` 两种方法来支持顺序播放音频，避免发生同时叠加音频播放的问题。然而，这两种方式各有弊端：
+
+1. `onCompleted` 是完全异步的回调，当有多个音频要组合播放时，就会带来多重回调的问题。
+
+    ``` py
+    # 回调地狱
+    self.say("hello", onCompleted=\
+         lambda: self.say("wukong", onCompleted=\
+             lambda: self.say("robot")))
+    ```    
+
+2. `wait` 则是阻塞主线程的，当使用这种模式播放音频时，又会导致在播放的时候无法唤醒。
+
+因此，在 3.4.0 ，我们为 Player 加入了一个子线程播放队列，使用生产者-消费者的模式，当有新的音频需要播放时，将会丢进这个队列里交由播放器去按先进先出的方式消费。
+
+这个机制的引入，我们很好的结合了 `onCompleted` 的不阻塞和 `wait` 按顺序播放的优点。例如，对于上面的例子，在 3.4.0 后，你可以这么写：
+
+    ``` py
+    self.say("hello")
+    self.say("wukong")
+    self.say("robot")
+    ```
+是不是优雅多了？;)
+
+> 注意：新的机制引入后， `wait` 参数也不再被需要，所以已经被废弃。请大家不要再使用。
+
+### ChatGPT 支持上下文对话
+
+加入了 ChatGPT 上下文对话的支持。
+
+### Fixes
+
+* 不二次判断Unit的意图([#200](https://github.com/wzpan/wukong-robot/issues/200)) ([c59ce14](https://github.com/wzpan/wukong-robot/commit/c59ce14918519bf69e98e5c4a32b7761141504f1))
+
+### 特别感谢
+
+在本次更新，子线程播放队列和提醒插件里的cron规则和interval规则解析代码均由 ChatGPT 辅助生成。特别感谢 ChatGPT 的协助！
+
 ## 3.3.0
 
 1. OpenAI 支持设置代理。提供了 `proxy` 和 `api_base` 两种方式来帮助用户解决 OpenAI 接口无法直接访问的问题。新的配置如下：
