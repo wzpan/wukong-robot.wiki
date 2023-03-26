@@ -9,6 +9,8 @@
 * 增加提醒插件。 ([a7fb270](https://github.com/wzpan/wukong-robot/commit/a7fb270819c36aea8986f1017b36d39268596952))
 * 为音频播放增加一个子线程队列, 去除wait参数([#208](https://github.com/wzpan/wukong-robot/issues/208))
 * ChatGPT 支持上下文对话([#209](https://github.com/wzpan/wukong-robot/issues/209), [#193](https://github.com/wzpan/wukong-robot/issues/193)) ([0068c9a](https://github.com/wzpan/wukong-robot/commit/0068c9a9b1443c5e29f69aab0f2e7760d9b75d78))
+* 增加一个 TTS 线程池，使用分句多线程合成的方式加速 TTS 语音合成速度。
+
 
 #### 增加提醒插件
 
