@@ -1,5 +1,23 @@
 # 主仓库更新说明
 
+## 3.4.2
+
+OpenAI 超出 token 数量限制后丢弃历史会话。TTS 合成后优先进入播放。
+
+### Bug Fixes
+
+* 修复修改配置后self.player变为None的bug ([c00f454](https://github.com/wzpan/wukong-robot/commit/c00f45464052153127c96eda481cba70a42ed71d))
+* 修复OpenAI丢弃历史会话后不会朗读文本的bug ([2a6419a](https://github.com/wzpan/wukong-robot/commit/2a6419ae5d287dc19f56454b3c6792c10d7e3eaa))
+* 在 OpenAI token 超出限制后丢弃历史会话([#193](https://github.com/wzpan/wukong-robot/issues/193)) ([fee700c](https://github.com/wzpan/wukong-robot/commit/fee700c4907b32b87b6f9b3376b62c4e9fc1f764))
+* fix typo of Camera plugin. ([#219](https://github.com/wzpan/wukong-robot/issues/219)) ([09e896d](https://github.com/wzpan/wukong-robot/commit/09e896d6dbde51a9225aaca690664a6653ffee6b))
+
+
+### Features
+
+* 移除未经测试的指令 ([1f087c7](https://github.com/wzpan/wukong-robot/commit/1f087c75669daac0e87fd5765a9b285a93e81dcc))
+* 重构 DockerfileArm ([53424e7](https://github.com/wzpan/wukong-robot/commit/53424e7bc5c064f8ea0ad5c6bd80882ef3667bee))
+* TTS合成后优先进入播放([#208](https://github.com/wzpan/wukong-robot/issues/208)); 修复某些特定情况下删除提醒失败的bug ([1eaaea3](https://github.com/wzpan/wukong-robot/commit/1eaaea342cd2844fcc65cc6507a2995216a6ef79))
+
 ## 3.4.0
 
 在本次更新，子线程播放队列和提醒插件里的cron规则和interval规则解析代码均由 ChatGPT 辅助生成。特别感谢 ChatGPT 的协助！
