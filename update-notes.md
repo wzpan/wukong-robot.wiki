@@ -6,14 +6,14 @@
 
 【wukong-robot + ChatGPT 实现支持流式对话的智能音箱】 https://www.bilibili.com/video/BV1Bh411g7t2/?share_source=copy_web&vd_source=84877ef432f0e2745d4600027059e155
 
-## features
+### features
 
 * 极客模式的默认结束时间从5回合拉长到20回合 ([4a5524d](https://github.com/wzpan/wukong-robot/commit/4a5524d24dabcf52738a34314373c141e0be3ffa))
 * 美化气泡排版，实现代码高亮 ([63d0e78](https://github.com/wzpan/wukong-robot/commit/63d0e7852908e56f3e80f14beb2726193a9027b1))
 * 增加闲聊插件 ([c071590](https://github.com/wzpan/wukong-robot/commit/c071590827833e9e1c967e07100d82d6e9370abb)) 见使用说明：https://wukong.hahack.com/#/official?id=gossip
 * ChatGPT 支持流式输出，优化响应速度 ([53e969e](https://github.com/wzpan/wukong-robot/commit/53e969e690caa464b00d42cd1e84198f7ca8fd74))
 
-## bug fixes
+### bug fixes
 
 * 废弃activeMode([#224](https://github.com/wzpan/wukong-robot/issues/224));
 * 修复极客模式下的若干bug ([5d79aca](https://github.com/wzpan/wukong-robot/commit/5d79aca50b9b2e68277176c96b758374c2ede46b))
