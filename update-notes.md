@@ -1,5 +1,13 @@
 # 主仓库更新说明
 
+## 3.5.3
+
+### Bug Fixes
+
+* 修复语音交互回复失败问题 ([4f19689](https://github.com/wzpan/wukong-robot/commit/4f19689927c78e5343a64387eec2fba427ec156e)), closes [#269](https://github.com/wzpan/wukong-robot/issues/269)
+* 修复edgeTTS在极客模式下的问题([#259](https://github.com/wzpan/wukong-robot/issues/259)) ([b3c9c8d](https://github.com/wzpan/wukong-robot/commit/b3c9c8d4dced233e14588651a313f0c50c234a5a))
+
+
 ## 3.5.2
 
 ### Bug Fixes
